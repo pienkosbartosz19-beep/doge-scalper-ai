@@ -1,0 +1,2 @@
+# doge-scalper-ai
+hmmm 
